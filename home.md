@@ -4,7 +4,7 @@
 Welcome to the code_tools wiki!
 
 [Repository for this project](https://github.com/randaleike/code_tools.git)<br>
-[Documentation for this project](https://github.com/randaleike/code_tools/wiki/Code-generation-and-maintenance-tools)<br>
+[Documentation for this project](https://github.com/randaleike/code_tools/wiki)<br>
 [To report issues](https://github.com/randaleike/code_tools/issues)<br>
 [Change log for this project](https://github.com/randaleike/code_tools/master/CHANGELOG.md)<br>
 [Contribution guidelines for this project](https://github.com/randaleike/code_tools/master/CONTRIBUTING.md)<br>
