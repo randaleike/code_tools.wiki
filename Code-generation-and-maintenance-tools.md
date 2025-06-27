@@ -1,6 +1,6 @@
 ![Python Logo](https://www.python.org/static/community_logos/python-logo.png "Sample inline image")
 
-# Code generation and maintenance tools for C CPP Python Typescript files
+# Code generation and maintenance tools for C, CPP, Python, and Typescript files
 Welcome to the code_tools wiki!
 
 [Repository for this project](https://github.com/randaleike/code_tools.git)<br>
